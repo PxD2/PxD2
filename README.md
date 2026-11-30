@@ -12,7 +12,7 @@ First steel → mothball fleet refit.
 The future of defense, security, and prosperity is autonomy.  
 **PXD2 will lead the way** — by consistent, unyielding hard work.
 
-[**Walk the floor →**](https://pxd2.github.io/) · [**All sites**](https://pxd2.github.io/sites/) · [Hackspace](https://pxd2.github.io/pxd2spaces/) · [Company · investors](https://pxd2.github.io/company/)
+[**Walk the floor →**](https://pxd2.github.io/) · [**All sites**](https://pxd2.github.io/sites/) · [Makerspace](https://pxd2.github.io/pxd2spaces/) · [Company · investors](https://pxd2.github.io/company/)
 
 </div>
 
@@ -89,7 +89,7 @@ Git is ready for **many** sites. Two pipes: GitHub Pages on the hall, and FTP/SF
 | Alexandria | [pxd2.github.io/alexandria](https://pxd2.github.io/alexandria/) |
 | Studio A | [pxd2.github.io/studioa](https://pxd2.github.io/studioa/) |
 | Helix CAD | [pxd2.github.io/cad2](https://pxd2.github.io/cad2/) |
-| Hackspace | [pxd2.github.io/pxd2spaces](https://pxd2.github.io/pxd2spaces/) |
+| Makerspace | [pxd2.github.io/pxd2spaces](https://pxd2.github.io/pxd2spaces/) |
 | Company | [pxd2.github.io/company](https://pxd2.github.io/company/) |
 
 The open-builds page is a PXD2-held **index** of 348 public listings from [Comparee Hub](https://comparee.ai/projects), with extracted GitHub repos. Original reviews stay on Comparee.
