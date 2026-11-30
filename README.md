@@ -24,10 +24,10 @@ open-source local AI server. No cloud bills, no data sold, and it keeps working 
 
 | Project | What it does | License |
 | --- | --- | --- |
-| **[Squawk](https://pxd2.github.io/squawk/)** | One easy push-to-talk screen for local AI and the machines and gadgets around you. Windows, macOS, Linux, Raspberry Pi and $10 ESP32 handhelds. | AGPL-3.0 / Apache-2.0 |
-| **[COG + Alexandria](https://github.com/PxD2/cog)** | A free encyclopedia built from public sources, with a tutor and read-aloud running on Lemonade. | Apache-2.0 |
+| **[Squawk](https://pxd2.github.io/squawk/)** | One easy push-to-talk screen for local AI and the machines and gadgets around you. Windows, macOS, Linux, Raspberry Pi and $10 ESP32 handhelds. | MIT |
+| **[COG + Alexandria](https://github.com/PxD2/cog)** | A free encyclopedia built from public sources, with a tutor and read-aloud running on Lemonade. | MIT |
 | **[PXD2 CAD](https://github.com/PxD2/cad)** | Browser CAD for 3D printing. Describe a part and Lemonade drafts it. [Try it](https://pxd2.github.io/cad/). | MIT |
-| **[encyc-lex](https://github.com/PxD2/encyc-lex)** | Public phrase books and encyclopedia shards, with round-trip tests. | Apache-2.0 |
+| **[encyc-lex](https://github.com/PxD2/encyc-lex)** | Public phrase books and encyclopedia shards, with round-trip tests. | MIT |
 | **[LEX](https://github.com/PxD2/lex)** | Send a short number instead of a whole paragraph: 1, 2 or 4-byte ids for shared phrase books. | Apache-2.0 |
 | **[web-systems](https://github.com/PxD2/web-systems)** | How we build, host and keep client sites: GitHub Pages plus the boxes we already own. | MIT |
 
